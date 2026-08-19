@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_PATH = os.path.join(ROOT, "SUMMARY.pdf")
 
 # ---- EDIT BEFORE SUBMITTING ----
-COURSE_CODE = "<COURSE CODE>"
+COURSE_CODE = "BCA 301-5"
 GROUP_ID = "5"
 MEMBER_NAMES = "Lucky Bohra N (2441664), Neel Vikram Jadhav (2441636), Shreyas V (2441656)"
 TRACK = "Track 1 — Warehouse Logistics Agent (Unit 2, Informed Search)"
@@ -151,12 +151,6 @@ complexity_table.setStyle(TableStyle([
     ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#1a237e")),
 ]))
 story.append(complexity_table)
-
-story.append(Spacer(1, 8))
-story.append(Paragraph(
-    "<i>Note: replace the course code placeholder above with the actual course code before submitting.</i>",
-    ParagraphStyle("Note", parent=body, fontSize=7.5, textColor=colors.grey),
-))
 
 doc.build(story)
 print(f"Wrote {OUT_PATH}")

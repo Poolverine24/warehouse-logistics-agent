@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Course Code | `<COURSE CODE>` |
+| Course Code | BCA 301-5 |
 | Group ID | 5 |
 | Team Members | Lucky Bohra N (2441664), Neel Vikram Jadhav (2441636), Shreyas V (2441656) |
 | Selected Track | Track 1 — Warehouse Logistics Agent (Unit 2, Informed Search) |
@@ -47,4 +47,3 @@ then **package → bay**.
 | Space Complexity | `O(V)` for the open/closed sets and g-score table | Peak open/closed sets ≤ 52 entries per leg |
 | Path Optimality | Optimal on each leg, since `h(n)` is admissible & consistent | Leg 1 cost 14, Leg 2 cost 15 → **total path cost 29**, **total nodes expanded 58**, total search time ≈0.18 ms |
 
-*Note: replace `<COURSE CODE>` with the actual course code before submitting.*

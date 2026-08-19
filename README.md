@@ -25,11 +25,10 @@ package, picks it up, then delivers it to a loading bay.
 
 ## Start here if you're joining
 
-1. Read [`00_SHARED_CONTRACT.md`](00_SHARED_CONTRACT.md) — the interface all
-   three components agree on. Do this before writing anything.
-2. Open your prompt in [`docs/handoff/`](docs/handoff/) and follow it.
-3. See [`docs/handoff/README_TEAM_PLAN.md`](docs/handoff/README_TEAM_PLAN.md)
-   for the overall plan and deliverables checklist.
+Read [`00_SHARED_CONTRACT.md`](00_SHARED_CONTRACT.md) first — it's the
+interface all three components agree on, so the pieces fit together when we
+merge. Build only the files listed against your name in the table above;
+don't edit anyone else's.
 
 ## Setup
 

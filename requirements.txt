@@ -1,0 +1,4 @@
+# pygame-ce, not stock pygame: on Python 3.14 stock pygame 2.6.1 has a broken
+# font module (circular import in pygame.font). pygame-ce is a drop-in
+# replacement with the same `import pygame` API.
+pygame-ce>=2.5.8

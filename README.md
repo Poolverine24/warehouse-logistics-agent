@@ -13,7 +13,7 @@ package, picks it up, then delivers it to a loading bay.
 |---|---|---|---|
 | _[name]_ | Search algorithm | `src/grid.py`, `src/astar.py` | |
 | _[name]_ | Visualization | `src/agent.py`, `src/visualize.py` | |
-| _[name]_ | Integration & docs | `src/logger_config.py`, `main.py`, docs | |
+| Shreyas | Integration & docs | `src/logger_config.py`, `main.py`, docs | [@shreyas-2217](https://github.com/shreyas-2217) |
 
 ## Status
 
@@ -21,7 +21,7 @@ package, picks it up, then delivers it to a loading bay.
 |---|---|---|
 | Grid + A\* search | A | ⬜ not started |
 | Renderer + animation | B | ✅ done |
-| Logging + main loop + docs | C | ⬜ not started |
+| Logging + main loop + docs | C | ✅ done |
 
 ## Start here if you're joining
 
